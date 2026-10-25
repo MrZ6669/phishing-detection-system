@@ -1,0 +1,29 @@
+{
+  "model_name": "phishing_email_logistic_regression",
+  "model_version": "1.0.0",
+  "algorithm": "LogisticRegression",
+  "training_dataset": "Curated Phishing Emails Benchmark (CEAS_08, Enron, Nazario)",
+  "source_url": "https://zenodo.org/records/8339691",
+  "source_sha256": "818fc26720e20f01b14e561e6c15f5662eeae329882af6a290f0c01d372e8928",
+  "total_dataset_records": 69938,
+  "train_records": 48956,
+  "val_records": 10491,
+  "test_records": 10491,
+  "training_date": "2026-10-24T21:21:23.256222+00:00",
+  "thresholds": {
+    "low": 0.5,
+    "high": 0.85
+  },
+  "label_mapping": {
+    "0": "legitimate",
+    "1": "phishing"
+  },
+  "random_seed": 42,
+  "metrics": {
+    "accuracy": 0.9842,
+    "precision": 0.9822,
+    "recall": 0.9882,
+    "f1_score": 0.9852,
+    "roc_auc": 0.9986
+  }
+}

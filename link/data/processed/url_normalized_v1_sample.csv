@@ -1,0 +1,9 @@
+url_id,url,label,source_dataset
+URL_0001,http://192.168.1.1/banking/login.php?session=verified,phishing,PhiUSIIL
+URL_0002,https://www.google.com/search?q=machine+learning,legitimate,PhiUSIIL
+URL_0003,http://secure-paypal-update.credential-check.com/signin,phishing,PhiUSIIL
+URL_0004,https://en.wikipedia.org/wiki/Phishing,legitimate,PhiUSIIL
+URL_0005,https://bit.ly/3xSuspiciousShortenerAuth,phishing,PhiUSIIL
+URL_0006,https://github.com/torvalds/linux,legitimate,Tranco
+URL_0007,http://appleid.apple.com.manage-verify.org/auth,phishing,PhiUSIIL
+URL_0008,https://www.amazon.com/gp/help/customer/display.html,legitimate,Tranco

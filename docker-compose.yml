@@ -1,0 +1,95 @@
+services:
+  # ----------------------------------------------------------------------------
+  # React + Vite Frontend UI
+  # ----------------------------------------------------------------------------
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: phish_frontend
+    ports:
+      - "${VITE_PORT:-3000}:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - app_network
+
+  # ----------------------------------------------------------------------------
+  # Laravel Backend API Gateway
+  # ----------------------------------------------------------------------------
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: phish_backend
+    ports:
+      - "${LARAVEL_PORT:-8000}:8000"
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      APP_DEBUG: ${APP_DEBUG:-false}
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_DATABASE: ${DB_DATABASE:-phishing_detector}
+      DB_USERNAME: ${DB_USERNAME:-phish_user}
+      DB_PASSWORD: ${DB_PASSWORD:-phish_secure_password}
+      ML_SERVICE_URL: http://ml_service:8001
+      ML_TIMEOUT_SECONDS: ${ML_TIMEOUT_SECONDS:-10}
+    depends_on:
+      - mysql
+      - ml_service
+    restart: unless-stopped
+    networks:
+      - app_network
+      - internal_ml_network
+
+  # ----------------------------------------------------------------------------
+  # Python FastAPI ML Inference Microservice (Internal Network Only)
+  # ----------------------------------------------------------------------------
+  ml_service:
+    build:
+      context: .
+      dockerfile: ml_service/Dockerfile
+    container_name: phish_ml_service
+    environment:
+      ML_DEBUG: "false"
+      ML_PORT: "8001"
+    volumes:
+      - ./mail/models:/workspace/mail/models:ro
+      - ./link/models:/workspace/link/models:ro
+    restart: unless-stopped
+    networks:
+      - internal_ml_network
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8001/health/live || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  # ----------------------------------------------------------------------------
+  # MySQL Database (Scan Metadata & Anonymized Audit Only)
+  # ----------------------------------------------------------------------------
+  mysql:
+    image: mysql:8.0
+    container_name: phish_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-phish_root_secure_password}
+      MYSQL_DATABASE: ${DB_DATABASE:-phishing_detector}
+      MYSQL_USER: ${DB_USERNAME:-phish_user}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-phish_secure_password}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+    networks:
+      - app_network
+
+networks:
+  app_network:
+    driver: bridge
+  internal_ml_network:
+    driver: bridge
+    internal: true
+
+volumes:
+  mysql_data:

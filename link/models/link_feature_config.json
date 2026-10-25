@@ -1,0 +1,31 @@
+{
+  "feature_order": [
+    "URLLength",
+    "DomainLength",
+    "IsDomainIP",
+    "TLDLength",
+    "NoOfSubDomain",
+    "NoOfLettersInURL",
+    "NoOfDegitsInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpcharRatioInURL",
+    "IsHTTPS",
+    "CharContinuationRate",
+    "TLDLegitimateProb",
+    "URLCharProb",
+    "URLSimilarityIndex",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "LetterRatioInURL",
+    "DegitRatioInURL",
+    "EqualsRatioInURL",
+    "QmarkRatioInURL",
+    "AmpersandRatioInURL",
+    "OtherSpcharRatioInURL"
+  ],
+  "scaling_method": "standard",
+  "category": "Category A (URL_ONLY Zero-Fetch Compliant)"
+}

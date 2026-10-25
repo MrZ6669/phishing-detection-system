@@ -1,0 +1,7 @@
+email_id,sender,subject,body,label,source_dataset
+MAIL_0001,"security@paypal-verification.com","URGENT: Verify Account","Dear user your PayPal account has been suspended. Please confirm your credentials immediately at http://secure-paypal-check.com/verify to restore access.","phishing","CEAS_08"
+MAIL_0002,"hr@enron.com","Company Holiday Schedule 2001","Attached please find the company holiday schedule for the upcoming calendar year 2001. Contact HR if you have questions.","legitimate","Enron"
+MAIL_0003,"alert@bankofamerica-secure.net","Security Alert: Suspicious Login","We detected unauthorized access to your online banking profile. Click http://192.168.1.50/boa/login to authenticate your identity.","phishing","Nazario"
+MAIL_0004,"support@apache.org","SpamAssassin 3.4.6 Released","The Apache SpamAssassin project is pleased to announce the release of version 3.4.6. Check release notes at https://spamassassin.apache.org.","legitimate","SpamAssassin"
+MAIL_0005,"barrister.john@nigerian-attorney.org","Urgent Assistance Needed: Fund Transfer","I am Barrister John seeking your confidential assistance to transfer the sum of $25.5 Million USD into your overseas account. 30% will be your commission.","phishing","Nigerian_Fraud"
+MAIL_0006,"newsletter@python.org","Python Weekly Issue 500","Welcome to issue 500 of Python Weekly. Tutorials include pandas dataframes, FastAPI async endpoints, and scikit-learn best practices.","legitimate","Enron"

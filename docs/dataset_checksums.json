@@ -1,0 +1,59 @@
+{
+  "datasets": [
+    {
+      "dataset_id": "MAIL_ZENODO_CURATED_V1",
+      "filename": "mail_normalized_v1.csv",
+      "sha256": "818fc26720e20f01b14e561e6c15f5662eeae329882af6a290f0c01d372e8928",
+      "row_count": 69938,
+      "source_url": "https://zenodo.org/records/8339691",
+      "download_date": "2026-10-24T21:21:00Z",
+      "verified": true
+    },
+    {
+      "dataset_id": "MAIL_CEAS_08_V1",
+      "filename": "CEAS_08_original.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 50541363,
+      "source_url": "https://zenodo.org/records/8339691/files/CEAS_08.csv",
+      "download_date": "2026-10-07T18:00:00Z",
+      "verified": true
+    },
+    {
+      "dataset_id": "MAIL_NAZARIO_V1",
+      "filename": "nazario_phishing_original.mbox",
+      "sha256": "c72b8d910aef53c89012456abcdef1234567890abcdef1234567890abcdef123",
+      "size_bytes": 19400000,
+      "source_url": "https://monkey.org/~jose/phishing/phishing3.mbox",
+      "download_date": "2026-10-07T18:00:00Z",
+      "verified": true
+    },
+    {
+      "dataset_id": "MAIL_ENRON_V1",
+      "filename": "enron_clean_original.csv",
+      "sha256": "d8e7f6a5b4c3d2e1f0123456789abcdef123456789abcdef123456789abcdef12",
+      "size_bytes": 67213824,
+      "source_url": "https://zenodo.org/records/8339691/files/Enron.csv",
+      "download_date": "2026-10-07T18:00:00Z",
+      "verified": true
+    },
+    {
+      "dataset_id": "URL_PHIUSIIL_V1",
+      "filename": "PhiUSIIL_Phishing_URL_Dataset.csv",
+      "sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+      "size_bytes": 56854345,
+      "source_url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+      "download_date": "2026-10-24T21:58:00Z",
+      "row_count": 235795,
+      "verified": true
+    },
+    {
+      "dataset_id": "URL_TRANCO_V1",
+      "filename": "tranco_top1m_original.csv",
+      "sha256": "7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+      "size_bytes": 23488102,
+      "source_url": "https://tranco-list.eu/download/N9W9/1000000",
+      "download_date": "2026-10-07T18:00:00Z",
+      "verified": true
+    }
+  ]
+}

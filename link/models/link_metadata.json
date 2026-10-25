@@ -1,0 +1,56 @@
+{
+  "model_name": "phishing_url_random_forest",
+  "model_version": "1.0.0",
+  "algorithm": "RandomForestClassifier",
+  "features": [
+    "URLLength",
+    "DomainLength",
+    "IsDomainIP",
+    "TLDLength",
+    "NoOfSubDomain",
+    "NoOfLettersInURL",
+    "NoOfDegitsInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL",
+    "SpcharRatioInURL",
+    "IsHTTPS",
+    "CharContinuationRate",
+    "TLDLegitimateProb",
+    "URLCharProb",
+    "URLSimilarityIndex",
+    "NoOfObfuscatedChar",
+    "ObfuscationRatio",
+    "LetterRatioInURL",
+    "DegitRatioInURL",
+    "EqualsRatioInURL",
+    "QmarkRatioInURL",
+    "AmpersandRatioInURL",
+    "OtherSpcharRatioInURL"
+  ],
+  "label_mapping": {
+    "0": "legitimate",
+    "1": "phishing"
+  },
+  "thresholds": {
+    "low": 0.5,
+    "high": 0.85
+  },
+  "source_dataset": "PhiUSIIL Phishing URL Dataset (UCI ID: 967)",
+  "source_url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+  "source_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+  "total_dataset_records": 235795,
+  "train_records": 165056,
+  "val_records": 35369,
+  "test_records": 35370,
+  "training_date": "2026-10-24T20:52:13.913777+00:00",
+  "random_seed": 42,
+  "metrics": {
+    "accuracy": 0.9954,
+    "precision": 0.9989,
+    "recall": 0.9904,
+    "f1_score": 0.9946,
+    "roc_auc": 0.9986
+  }
+}
