@@ -158,6 +158,7 @@ Access the application at `http://localhost:3000`.
 
 ## 5. Comprehensive Documentation
 
+- [Academic Methodology & Supervisor Defense Guide (Data, Cleaning, Model Rationale)](docs/academic_methodology_guide.md)
 - [System Architecture](docs/architecture.md)
 - [Zero-Fetch & Email Privacy Security Architecture](docs/security.md)
 - [Automated Quality Gates & Test Suite (63 Tests)](docs/testing.md)
