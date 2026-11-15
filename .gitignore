@@ -83,3 +83,8 @@ phiusiil+phishing+url+dataset/
 *.tmp
 *.bak
 *.checkpoint
+
+data/
+.obsidian/
+Untitled.base
+2026-10-28.md
