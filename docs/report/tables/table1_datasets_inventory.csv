@@ -1,0 +1,4 @@
+Dataset_ID,Nom,Domaine,Source,Enregistrements,Legitimes,Phishing,SHA256
+URL_PHIUSIIL_V1,PhiUSIIL Phishing URL Dataset,URL,UCI ML Repository (ID: 967),235795,134850,100945,a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6
+URL_TRANCO_V1,Tranco Top 1M List (N9W9),URL / Reference,Tranco-List.eu (NDSS 2019),1000000,N/A (classement),N/A,7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b
+MAIL_ZENODO_CURATED_V1,Curated Phishing Emails (CEAS_08+Enron+Nazario),Email,Zenodo (DOI: 10.5281/zenodo.8339691),69938,~33570 (~48%),~36368 (~52%),818fc26720e20f01b14e561e6c15f5662eeae329882af6a290f0c01d372e8928

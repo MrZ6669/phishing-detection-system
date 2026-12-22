@@ -1,0 +1,13 @@
+Type,Input,Attendu,Predit,Score_Phishing
+URL,https://www.google.com,Legitime attendu,legitimate,0.0198
+URL,https://www.paypal.com/signin,Legitime attendu,legitimate,0.1364
+URL,http://paypal-secure-login.xyz/account/verify?token=abc123,Phishing attendu,phishing,1.0
+URL,http://192.168.1.1/phish/login.html,Phishing attendu,phishing,1.0
+URL,https://docs.python.org/3/library/os.html,Legitime attendu (FP observe),phishing,1.0
+URL,http://bit.ly/3xAm9Z,Suspect/Raccourcisseur,phishing,1.0
+URL,http://secure-update-bankofamerica.gq/login?user=victim&redirect=steal,Phishing attendu,phishing,1.0
+Email,"Dear customer, your account has been suspended. Click here to ver...",Phishing attendu,phishing,0.9995
+Email,Hi! Meeting is at 3pm tomorrow. See you there....,Legitime attendu,legitimate,0.0654
+Email,"URGENT: You have won $1,000,000! Send your bank details NOW to cl...",Phishing attendu,phishing,0.9983
+Email,Please find attached the quarterly report as discussed....,Legitime attendu,legitimate,0.0711
+Email,Your password will expire in 24 hours. Login immediately at http:...,Phishing attendu,phishing,0.9083

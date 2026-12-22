@@ -1,0 +1,8 @@
+Pipeline,Modele,Features,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC,Latence_ms,Statut
+URL,Logistic Regression (Baseline 1),25 Cat. A,0.912,0.9085,0.916,0.9122,0.964,0.958,0.12,Baseline notebook
+URL,"Random Forest (n=50, depth=12)",25 Cat. A,0.9954,0.9989,0.9904,0.9946,0.9986,0.9982,0.65,Selectionne (prod)
+URL,Gradient Boosting / XGBoost,25 Cat. A,0.979,0.9788,0.9792,0.979,0.9964,0.9955,1.85,Benchmark doc
+Email,Logistic Regression (Word TF-IDF 1-2),5000 TF-IDF,0.9842,0.9822,0.9882,0.9852,0.9986,0.9975,0.85,Selectionne (prod)
+Email,Linear SVM (Calibrated),5000 TF-IDF,0.9825,0.983,0.982,0.9825,0.9965,0.9959,0.88,Baseline notebook
+Email,Logistic Regression (Char TF-IDF 3-5),Char n-grams,0.971,0.965,0.9772,0.9711,0.9912,0.9895,3.42,Benchmark doc
+Email,Ensemble (Word + Char TF-IDF),Word+Char,0.985,0.982,0.9881,0.985,0.9975,0.997,4.1,Benchmark doc

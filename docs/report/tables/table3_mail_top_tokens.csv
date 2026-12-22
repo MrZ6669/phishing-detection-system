@@ -1,0 +1,41 @@
+Classe,Rang,Token,Coefficient
+Phishing (+),1,your,7.2642
+Phishing (+),2,you,4.6137
+Phishing (+),3,love,4.5746
+Phishing (+),4,2004,4.2089
+Phishing (+),5,men,3.8397
+Phishing (+),6,com,3.8389
+Phishing (+),7,our,3.7064
+Phishing (+),8,her,3.6316
+Phishing (+),9,site,3.6304
+Phishing (+),10,http,3.5571
+Phishing (+),11,2005,3.548
+Phishing (+),12,monkey org,3.3778
+Phishing (+),13,life,3.3199
+Phishing (+),14,your account,3.2458
+Phishing (+),15,sex,3.2276
+Phishing (+),16,money,3.2163
+Phishing (+),17,monkey,3.207
+Phishing (+),18,man,3.1768
+Phishing (+),19,remove,3.0706
+Phishing (+),20,jose,2.8476
+Legitimate (-),1,enron,-9.2567
+Legitimate (-),2,wrote,-6.917
+Legitimate (-),3,thanks,-6.6227
+Legitimate (-),4,2008,-5.6471
+Legitimate (-),5,vince,-5.4075
+Legitimate (-),6,opensuse,-4.9592
+Legitimate (-),7,2007,-4.7632
+Legitimate (-),8,louise,-4.7273
+Legitimate (-),9,tony,-4.4802
+Legitimate (-),10,the,-4.2155
+Legitimate (-),11,doc,-4.2012
+Legitimate (-),12,at http,-3.9684
+Legitimate (-),13,on,-3.9591
+Legitimate (-),14,nz,-3.9089
+Legitimate (-),15,ie,-3.872
+Legitimate (-),16,713,-3.8199
+Legitimate (-),17,2000,-3.7066
+Legitimate (-),18,perl,-3.6551
+Legitimate (-),19,to,-3.474
+Legitimate (-),20,attached,-3.4203

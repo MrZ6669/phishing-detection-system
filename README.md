@@ -2,6 +2,8 @@
 
 An enterprise-grade, academic cybersecurity threat detection system featuring dual machine learning inference pipelines for **Email Phishing** and **Lexical Link/URL Phishing** classification.
 
+**Authors (ESPRIM — Machine Learning Avancé):** Zrafi Abdessalem · Skhiri Mohamed · Islem Benamor · Ahmed Ismail
+
 > **CRITICAL ENVIRONMENT NOTICE:**  
 > **Models are trained in Google Colab.**  
 > **The local environment is used strictly for inference, integration, testing and deployment.**  
@@ -143,10 +145,13 @@ python -m pytest mail/tests link/tests ml_service/tests -v
 python -m pytest ml_service/tests/test_security_zero_fetch.py ml_service/tests/test_edge_cases_and_payloads.py -v
 ```
 
-### Starting FastAPI ML Service Locally
+### Starting FastAPI ML Service & Web Console Locally
 ```bash
+python scripts/run_app.py
+# Or directly via Uvicorn:
 python -m uvicorn ml_service.app.main:app --host 127.0.0.1 --port 8001
 ```
+Access the ML Web Console at `http://127.0.0.1:8001/` and Swagger API Docs at `http://127.0.0.1:8001/docs`.
 
 ### Full Deployment via Docker Compose
 ```bash
@@ -156,8 +161,11 @@ Access the application at `http://localhost:3000`.
 
 ---
 
-## 5. Comprehensive Documentation
+## 5. Comprehensive Documentation & Technical Reports
 
+- [CRISP-DM Academic & Technical Report — French (PDF)](docs/report/rapport_phishing_detection.pdf)
+- [CRISP-DM Academic & Technical Report — French (Editable DOCX)](docs/report/rapport_phishing_detection.docx)
+- [CRISP-DM Technical Report — English (Interactive HTML)](docs/report/phishing_detection_report.html)
 - [Academic Methodology & Supervisor Defense Guide (Data, Cleaning, Model Rationale)](docs/academic_methodology_guide.md)
 - [System Architecture](docs/architecture.md)
 - [Zero-Fetch & Email Privacy Security Architecture](docs/security.md)
